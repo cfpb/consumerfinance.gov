@@ -35,7 +35,7 @@
     "@eslint/js": "10.0.1",
     "@vitest/coverage-v8": "4.1.12",
     "axe-core": "4.14.0",
-    "cypress": "16.2.0",
+    "cypress": "16.5.0",
     "cypress-axe": "1.7.0",
     "cypress-fail-fast": "8.2.0",
     "eslint": "10.13.0",
