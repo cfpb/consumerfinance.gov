@@ -190,10 +190,14 @@ COPY --from=node-builder ${APP_HOME}/cfgov/static_built ${PREBUILT_STATIC_PATH}
 # Also delete an unused test keyfiles from the gevent and ndg-httpsclient
 # Python packages. This avoids a false positive due to storing private
 # keyfiles in the image.
+#
+# Also delete an unneeded Wagtail starter project template directory.
+# This avoids a false positive for Django 6.0.10.
 RUN rm -rf ./cfgov/unprocessed && \
     rm -f /usr/local/lib/${PYTHON_VERSION}/site-packages/gevent/tests/*.key && \
     rm -f /usr/local/lib/${PYTHON_VERSION}/site-packages/gevent/tests/*.pem && \
-    rm -f /usr/local/lib/${PYTHON_VERSION}/site-packages/ndg/httpsclient/test/pki/localhost.key
+    rm -f /usr/local/lib/${PYTHON_VERSION}/site-packages/ndg/httpsclient/test/pki/localhost.key && \
+    rm -rf /usr/local/lib/${PYTHON_VERSION}/site-packages/wagtail/project_template
 
 # Run Django's collectstatic to collect assets from the frontend build.
 #
