@@ -150,29 +150,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cfpb/ccdb5-ui@npm:2.24.1":
-  version: 2.24.1
-  resolution: "@cfpb/ccdb5-ui@npm:2.24.1"
+"@cfpb/ccdb5-ui@npm:2.24.3":
+  version: 2.24.3
+  resolution: "@cfpb/ccdb5-ui@npm:2.24.3"
   dependencies:
-    "@cfpb/cfpb-design-system": "npm:5.10.3"
-    "@cfpb/design-system-react": "npm:2.0.6"
-    "@fontsource-variable/source-sans-3": "npm:5.3.1"
-    "@reduxjs/toolkit": "npm:^2.14.0"
+    "@cfpb/cfpb-design-system": "npm:5.10.4"
+    "@cfpb/design-system-react": "npm:2.0.7"
+    "@fontsource-variable/source-sans-3": "npm:5.3.2"
+    "@reduxjs/toolkit": "npm:^2.16.0"
     dayjs: "npm:^1.11.23"
     history: "npm:^5.3.0"
-    intro.js: "npm:8.6.0"
+    intro.js: "npm:8.7.0"
     lit: "npm:^3.3.3"
     prop-types: "npm:^15.8.1"
-    query-string: "npm:^10.0.0"
+    query-string: "npm:^10.0.1"
     react: "npm:^19.3.1"
     react-bootstrap: "npm:^2.10.10"
-    react-bootstrap-typeahead: "npm:^6.4.1"
+    react-bootstrap-typeahead: "npm:^6.4.2"
     react-dom: "npm:^19.3.1"
-    react-fast-compare: "npm:^3.2.2"
+    react-fast-compare: "npm:^3.2.4"
     react-modal: "npm:^3.16.3"
     react-redux: "npm:^9.3.1"
-    react-router: "npm:^8.5.1"
-  checksum: 10c0/0be1f9246524696f7dde1d605f81492bb41435be5e7b7e1331d81fd6ce89d311bb1f10db8199e8bc0c08fe9f6a5bc817133eb008ee84de72ff398c4a35217acb
+    react-router: "npm:^8.5.4"
+  checksum: 10c0/c4eb53f38efe2bacf2ddc831bf0b19bffc843f502f035ab93a146ec1be702bf893b1a2a38f61f3022e98cd5d393d92a58780bfb289950024b6c5b5cc9bb83ff8
   languageName: node
   linkType: hard
 
@@ -180,17 +180,6 @@ __metadata:
   version: 0.3.2
   resolution: "@cfpb/cfpb-analytics@npm:0.3.2"
   checksum: 10c0/7f1da9c1c6612432701b6919e0ce4aff18d856721b15b3739531013bdba52d0b88facb6f3567ab79a7ed4522e3d8a33b896be4b8f4276431d38bd8573c8bdaa7
-  languageName: node
-  linkType: hard
-
-"@cfpb/cfpb-design-system@npm:5.10.3":
-  version: 5.10.3
-  resolution: "@cfpb/cfpb-design-system@npm:5.10.3"
-  dependencies:
-    "@fontsource-variable/source-sans-3": "npm:5.3.0"
-    lit: "npm:3.3.3"
-    tippy.js: "npm:6.3.7"
-  checksum: 10c0/c7ec80ef4f1047748419ab891d2e3f9d1e758dcdacd596cb6dc591d799b5b9f12b26fd2638175d57f3c84e3e52a87ab1984c13675f90711757e62a24ebae8cfd
   languageName: node
   linkType: hard
 
@@ -205,17 +194,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cfpb/design-system-react@npm:2.0.6":
-  version: 2.0.6
-  resolution: "@cfpb/design-system-react@npm:2.0.6"
+"@cfpb/design-system-react@npm:2.0.7":
+  version: 2.0.7
+  resolution: "@cfpb/design-system-react@npm:2.0.7"
   dependencies:
     react-select: "npm:^5.10.2"
   peerDependencies:
-    "@cfpb/cfpb-design-system": 5.10.3
+    "@cfpb/cfpb-design-system": 5.10.4
     lit: ^3.3.3
     react: ^19.3.1
     react-dom: ^19.3.1
-  checksum: 10c0/f56a880840e23756d6fbd3f193aafe992cfd999924ed27197f772d62658d05357fecb07d07ea018392fcbaaafa663ab231231bf270ac2b819c4e76aa37f70340
+  checksum: 10c0/bb524c66d78d364ce3fcba6cf3a56a6a3d49e7799d05fc14bcf67416ed7b8880649c23795209558a49b52c6ef086d03b15b3674101b49b2f4243dc1c0b64078d
   languageName: node
   linkType: hard
 
@@ -840,17 +829,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/source-sans-3@npm:5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/source-sans-3@npm:5.3.0"
-  checksum: 10c0/8cc54fa29ea56713924dc97d39274dd26e83c9305365bfe6d663bebdff41795863996441c47a9e14660a2da7f77dfe7ae9a5fe324297d01271d48b4534a878e2
-  languageName: node
-  linkType: hard
-
 "@fontsource-variable/source-sans-3@npm:5.3.1":
   version: 5.3.1
   resolution: "@fontsource-variable/source-sans-3@npm:5.3.1"
   checksum: 10c0/fc3a2419f146c7f8d6bbc94e2589b885dc91a795bc846140e768dfc0242aeca1a69dffdebcc91c636396f2acedd087dc73550b2d7c996433936286f24d422b01
+  languageName: node
+  linkType: hard
+
+"@fontsource-variable/source-sans-3@npm:5.3.2":
+  version: 5.3.2
+  resolution: "@fontsource-variable/source-sans-3@npm:5.3.2"
+  checksum: 10c0/75f89646fdc11bccb836eb559d3adc21e03acb6074acc2d2d9a3b8ba51ca0f940dfa1ac2db7b7f3554649adb9b8fd422f3ef07f076d8da6b28ec92b28475f749
   languageName: node
   linkType: hard
 
@@ -1177,13 +1166,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@reduxjs/toolkit@npm:^2.14.0":
-  version: 2.14.0
-  resolution: "@reduxjs/toolkit@npm:2.14.0"
+"@reduxjs/toolkit@npm:^2.16.0":
+  version: 2.16.0
+  resolution: "@reduxjs/toolkit@npm:2.16.0"
   dependencies:
     "@standard-schema/spec": "npm:^1.0.0"
     "@standard-schema/utils": "npm:^0.3.0"
-    immer: "npm:^11.2.9"
+    immer: "npm:^11.2.14"
     redux: "npm:^5.0.1"
     redux-thunk: "npm:^3.1.0"
     reselect: "npm:^5.1.0"
@@ -1198,7 +1187,7 @@ __metadata:
       optional: true
     react-redux:
       optional: true
-  checksum: 10c0/7316d62f9773a2e5d44fdfbf29d54d9b3d133633cdd0d27d43bff1e0b02cde8f600200b6bed7610d3a676f5f68475c05e6960492f1e203873f493f00f6604b9c
+  checksum: 10c0/17b410048ffd4c84ff20639512e701d6cc8e9f5e9d7637411c8d1f2d24918a82c0f01ebb6697edcd704b1a143fdd1073d41635b42c22fe5c2022ddbba841de3b
   languageName: node
   linkType: hard
 
@@ -2253,7 +2242,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "ccdb5-ui@workspace:cfgov/unprocessed/apps/ccdb-search"
   dependencies:
-    "@cfpb/ccdb5-ui": "npm:2.24.1"
+    "@cfpb/ccdb5-ui": "npm:2.24.3"
   languageName: unknown
   linkType: soft
 
@@ -4077,10 +4066,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"immer@npm:^11.2.9":
-  version: 11.2.9
-  resolution: "immer@npm:11.2.9"
-  checksum: 10c0/fe64b10033aba3f89f778f0a28835c31f9ce28283f0b9a85245de3885442aea20ea8cf6bda7bca57f8159ff2c566ada6d9da9285461e120fe1587d335d648551
+"immer@npm:^11.2.14":
+  version: 11.2.14
+  resolution: "immer@npm:11.2.14"
+  checksum: 10c0/c9db7a7662ae3843f6b494783496b1d1888c3865c74773ce3f9f8a84a56a322b9b1539ffd99e647c9be64d0801f01c00226bc8118a31b336b43710c4e41b2751
   languageName: node
   linkType: hard
 
@@ -4133,10 +4122,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"intro.js@npm:8.6.0":
-  version: 8.6.0
-  resolution: "intro.js@npm:8.6.0"
-  checksum: 10c0/714991ccdc5431d0eb9f74c6734b94faa8894d628ea1c0997b37246ff45dc051e26b0b665c59cc2bd8b9004ffcfd0ccd6a6094cc8c7859f9d478406379d8e671
+"intro.js@npm:8.7.0":
+  version: 8.7.0
+  resolution: "intro.js@npm:8.7.0"
+  checksum: 10c0/5c659aaca34f435654c30c4052e7ab860f4f715056522ce1de3358831d794aeffba1b7f7b7914fb8cdb7d6a0cf7c9ba66f56c1ce81e873c0b1d220b1660184d4
   languageName: node
   linkType: hard
 
@@ -5751,13 +5740,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"query-string@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "query-string@npm:10.0.0"
+"query-string@npm:^10.0.1":
+  version: 10.0.1
+  resolution: "query-string@npm:10.0.1"
   dependencies:
     filter-obj: "npm:^6.1.0"
     split-on-first: "npm:^4.0.0"
-  checksum: 10c0/0cf6181f841510be1edabd6678ee1d752f047203a6672ee05a368a29b56f8698bec6a37f2937607d98fab55ebc882ccdfabfde26410dd8a57c0e1687991f2ece
+  checksum: 10c0/049a27b7e29d66a1a281f4b1786bb4ad6b0b57746bd0a2dcd161baad7a03e4d1727bfc247edfa44a5e8347698875504638814b22c2d6e0071eed2ced3e4f54e0
   languageName: node
   linkType: hard
 
@@ -5781,9 +5770,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-bootstrap-typeahead@npm:^6.4.1":
-  version: 6.4.1
-  resolution: "react-bootstrap-typeahead@npm:6.4.1"
+"react-bootstrap-typeahead@npm:^6.4.2":
+  version: 6.4.2
+  resolution: "react-bootstrap-typeahead@npm:6.4.2"
   dependencies:
     "@babel/runtime": "npm:^7.14.6"
     "@floating-ui/react-dom": "npm:^2.1.2"
@@ -5799,7 +5788,7 @@ __metadata:
   peerDependencies:
     react: ">=16.8.0"
     react-dom: ">=16.8.0"
-  checksum: 10c0/7e56703a29c0f721b7b1fcdbcd102edcbefb80d1d49d621d37a61278a3cdb4e467a8240b0a883f76a1002375527eca5d0742d445b042da099b9883523ae8f3e5
+  checksum: 10c0/c7bb2df6b7555679aeb7396f5717bf96b43bf0326b41001a1d2554f01f9f82b26ffb74a81e6fb3852292b84ac9da99e2ea07e41a2556b0df031a75c8e56a0805
   languageName: node
   linkType: hard
 
@@ -5868,10 +5857,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-fast-compare@npm:^3.2.2":
-  version: 3.2.2
-  resolution: "react-fast-compare@npm:3.2.2"
-  checksum: 10c0/0bbd2f3eb41ab2ff7380daaa55105db698d965c396df73e6874831dbafec8c4b5b08ba36ff09df01526caa3c61595247e3269558c284e37646241cba2b90a367
+"react-fast-compare@npm:^3.2.4":
+  version: 3.2.4
+  resolution: "react-fast-compare@npm:3.2.4"
+  checksum: 10c0/6c6bc7e091b12a15b685182943d8427147916faf3f19686ba9fbd8118a0a5c79d4f84e6da2c25bbfb9fd385ffa837034aff0971899a405a61e1c7f814dc7c5d6
   languageName: node
   linkType: hard
 
@@ -5923,9 +5912,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:^8.5.1":
-  version: 8.5.1
-  resolution: "react-router@npm:8.5.1"
+"react-router@npm:^8.5.4":
+  version: 8.5.4
+  resolution: "react-router@npm:8.5.4"
   dependencies:
     "@remix-run/route-pattern": "npm:^0.22.1"
     cookie-es: "npm:^3.1.1"
@@ -5941,7 +5930,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10c0/07503a26d5c5669d84d044e59e3a7f97dad36946dbb9ade14f243f187096bc12cea5bf7401f8681c602d9100238cef752bd3d0e6a742e1c0794e2abd20662368
+  checksum: 10c0/13eb548045aca386c7f00d5b8f079dbc8558bd05f0a52e7f1e312fa96c7a05e6a1d1ee2063a33b6c7e0e8023c18f5afe1aba4ad049d5f8c53f7266be88d548a6
   languageName: node
   linkType: hard
 
