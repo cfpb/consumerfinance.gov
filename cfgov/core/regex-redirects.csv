@@ -13,6 +13,9 @@ pattern,target_url,status_code
 # DO NOT REMOVE. Redirect to auto-create vanity URLs for Payments to Harmed Consumers
 /payments/(.*),/enforcement/payments-harmed-consumers/payments-by-case/$1,301
 
+# Redirect all iRegs URLs to the eCFR
+/rules-policy/regulations/.*?,/rules-policy/final-rules/code-federal-regulations/,301
+
 # Temporarily redirect all non-English pages to their English equivalent
 /language/.*,/,302
 
@@ -27,9 +30,6 @@ pattern,target_url,status_code
 /policy-compliance/rulemaking/(.*),/rules-policy/$1,301
 /policy-compliance/guidance/(.*),/compliance/$1,301
 /owning-a-home/process/(.*),/owning-a-home/$1,301
-
-# Redirect to temporarily fix iRegs 404s
-/rules-policy/regulations/\d{4}/(\d{4}/.*),/rules-policy/regulations/$1,301
 
 # eRegs
 # See discussion: https://GHE/eregs/eRegs-Notes/issues/2103#issuecomment-149183
