@@ -64,7 +64,7 @@ class TestAFewRedirects(SimpleTestCase):
             (
                 "/rules-policy/regulations/1234/5678/foo/bar",
                 301,
-                "/rules-policy/regulations/5678/foo/bar",
+                "/rules-policy/final-rules/code-federal-regulations/",
             ),
             (
                 "/leadership-calendar/",

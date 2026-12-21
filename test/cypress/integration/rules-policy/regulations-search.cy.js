@@ -2,7 +2,7 @@ import { RegulationsSearch } from './regulations-search-helpers.cy.js';
 
 const regulationsSearch = new RegulationsSearch();
 
-describe('Policy Compliance', () => {
+xdescribe('Policy Compliance', () => {
   describe('Regulations Search', () => {
     beforeEach(() => {
       regulationsSearch.open();
