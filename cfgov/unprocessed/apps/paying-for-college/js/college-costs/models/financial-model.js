@@ -253,11 +253,15 @@ const financialModel = {
       financialModel.values.fellowAssist_fellowship = 0;
       financialModel.values.fellowAssist_assistantship = 0;
 
-      if (getStateValue('programDependency') === 'independent') {
-        unsubCap = Math.max(0, getConstantsValue('totalIndepCaps')[year]);
-      } else {
-        unsubCap = Math.max(0, getConstantsValue('totalCaps')[year]);
-      }
+      // The annual limit covers subsidized and unsubsidized loans combined.
+      const totalCaps =
+        getStateValue('programDependency') === 'independent'
+          ? getConstantsValue('totalIndepCaps')
+          : getConstantsValue('totalCaps');
+      unsubCap = Math.max(
+        0,
+        totalCaps[year] - financialModel.values.fedLoan_directSub,
+      );
     }
 
     // enforce unsub range
